@@ -1,5 +1,5 @@
 {% set name = "BitMagic" %}
-{% set version = "7.13.4" %}
+{% set version = "9.3.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/tlk00/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 3a45e2f11396b09f963573af299d9ce03b6d100357d317c817cd91cca4ba84c4
+  sha256: 5be5f717d437cda2027bbbf17be810df1d7822805abd102216bf41fbed649cea
   patches:
     - 0001-fixed-clang-compilation-issues.patch
 
 build:
-  number: 2
+  number: 0
 
 test:
   commands:
